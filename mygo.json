@@ -1,0 +1,24 @@
+{
+  "name": "Floating Spotify Lyrics",
+  "slug": "floating-spotify-lyrics",
+  "identifier": "com.floatingspotifylyrics.app",
+  "version": "0.1.0",
+  "license": "MIT",
+  "copyright": "© 2026 Ricky Verdiyanto",
+  "main": "./cmd/floating-spotify-lyrics",
+  "out": "build",
+  "resourcesExclude": ["icon.png", "icon.icns"],
+  "macos": {
+    "icon": "resources/icon.icns",
+    "minimumSystemVersion": "13.0",
+    "dmgTitle": "Floating Spotify Lyrics",
+    "infoPlist": {
+      "LSUIElement": true,
+      "NSAppleEventsUsageDescription": "Floating Spotify Lyrics needs Automation access to control Spotify and read the current track."
+    }
+  },
+  "windows": {
+    "displayName": "Floating Spotify Lyrics",
+    "installDirName": "Floating Spotify Lyrics"
+  }
+}
