@@ -57,6 +57,19 @@ go run -tags=mygo_nowebview ./cmd/floating-spotify-lyrics
 - **macOS**: The first Spotify query triggers a macOS Automation prompt. Allow **Floating Spotify Lyrics** to control Spotify under **System Settings → Privacy & Security → Automation**.
 - **Windows (Beta)**: SMTC integration works automatically with local Spotify Desktop playback without additional permissions or configuration.
 
+#### macOS Gatekeeper (unsigned builds)
+
+Prebuilt macOS releases are currently ad-hoc signed without an Apple Developer certificate or notarization, so macOS may display `"Floating Spotify Lyrics" Not Opened` on first launch. Open it using either method:
+
+1. **Via System Settings (macOS Sequoia 15+)**:
+   - Click **Done** on the warning dialog (do not click **Move to Trash**).
+   - Open **System Settings → Privacy & Security**, scroll to **Security**.
+   - Click **Open Anyway** next to `"Floating Spotify Lyrics" was blocked`, then confirm with Touch ID or your password.
+2. **Via Terminal** (after copying the app to `/Applications`):
+   ```bash
+   xattr -dr com.apple.quarantine "/Applications/Floating Spotify Lyrics.app"
+   ```
+
 ## Usage & Controls
 
 | Action | How |
